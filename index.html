@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaGuard | Smart Water Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">💧</span>
+            <span>AquaGuard</span>
+        </div>
+
+        <select id="languageSelect" aria-label="Select language">
+            <option value="en">English</option>
+            <option value="kn">ಕನ್ನಡ</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ta">தமிழ்</option>
+            <option value="te">తెలుగు</option>
+        </select>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow" data-i18n="subtitle">SMART WATER MANAGEMENT</p>
+                <h1 data-i18n="title">Protect Every Drop.</h1>
+                <p data-i18n="description">
+                    Monitor your water system and detect leakage
+                    before it becomes a bigger problem.
+                </p>
+                <button id="checkBtn" class="primary-btn">
+                    <span data-i18n="check">Check Water System</span>
+                </button>
+            </div>
+            <div class="water-art">💧</div>
+        </section>
+
+        <section class="status-section">
+            <h2 data-i18n="overview">System Overview</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="card-icon blue">💧</div>
+                    <p data-i18n="flow">Water Flow</p>
+                    <h3 id="flowValue">12.5 <small>L/min</small></h3>
+                    <span data-i18n="flowStatus" id="flowStatus">
+                        Normal flow
+                    </span>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon green">🛡️</div>
+                    <p data-i18n="system">System Status</p>
+                    <h3 id="statusValue">SAFE</h3>
+                    <span id="statusText" data-i18n="safe">
+                        No leak detected
+                    </span>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon orange">🚨</div>
+                    <p data-i18n="alert">Leak Alerts</p>
+                    <h3 id="alertValue">0</h3>
+                    <span data-i18n="alertStatus">
+                        Alerts recorded
+                    </span>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="monitor">
+            <div class="monitor-header">
+                <div>
+                    <h2 data-i18n="monitorTitle">Leakage Monitor</h2>
+                    <p data-i18n="monitorDesc">
+                        Live simulated water monitoring
+                    </p>
+                </div>
+                <div id="statusBadge" class="badge safe-badge">
+                    ● SAFE
+                </div>
+            </div>
+
+            <div class="pipe">
+                <div class="pipe-water"></div>
+                <div class="pipe-drop">💧</div>
+            </div>
+
+            <div id="alertBox" class="alert-box safe-alert">
+                <span id="alertIcon">✅</span>
+                <div>
+                    <strong id="alertHeading" data-i18n="safeHeading">
+                        Everything looks good!
+                    </strong>
+                    <p id="alertMessage" data-i18n="safeMessage">
+                        Your water system is operating normally.
+                    </p>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button id="simulateBtn" class="danger-btn">
+                    <span data-i18n="simulate">Simulate Leak</span>
+                </button>
+                <button id="resetBtn" class="secondary-btn">
+                    <span data-i18n="reset">Reset System</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="tips">
+            <h2 data-i18n="tipsTitle">💡 Water Saving Tips</h2>
+            <div class="tip-grid">
+                <div class="tip" data-i18n="tip1">
+                    Check your taps regularly for dripping water.
+                </div>
+                <div class="tip" data-i18n="tip2">
+                    Turn off taps when not in use.
+                </div>
+                <div class="tip" data-i18n="tip3">
+                    Repair leakage as soon as possible.
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p data-i18n="footer">
+                AquaGuard © 2026 | Smart Water Protection
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
